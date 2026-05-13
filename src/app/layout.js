@@ -20,10 +20,11 @@ export default function RootLayout({ children }) {
     <html
       lang="en"
       className={`${OutfitFont.className} h-full antialiased`}
+      data-theme="light"
     >
       <body className="min-h-full flex flex-col">
         <Navbar></Navbar>
-        <main>
+        <main className="container mx-auto">
           {children}
         </main>
         <Footer></Footer>
